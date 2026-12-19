@@ -369,3 +369,23 @@ h2::after {
   .card { grid-template-columns: 1fr; }
   .card-grid { grid-template-columns: 1fr; }
 }
+
+/* Home page portrait */
+.hero-grid { grid-template-columns: 13rem 1fr; gap: 2.25rem; }
+.profile {
+  width: 13rem;
+  height: 13rem;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.about-figure { float: right; width: 45%; margin: 0.3rem 0 1rem 1.5rem; }
+.about-figure img { border: 1px solid var(--line); }
+#about::after { content: ""; display: block; clear: both; }
+
+@media (max-width: 760px) {
+  .hero-grid { grid-template-columns: 1fr; justify-items: start; }
+  .profile { width: 9rem; height: 9rem; }
+  .about-figure { float: none; width: 100%; margin: 1rem 0; }
+}
