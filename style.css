@@ -217,3 +217,16 @@ ul.plain .when { display: inline-block; min-width: 5.5rem; }
   :root:not([data-theme="light"]) .theme-toggle .icon-sun { display: block; }
   :root:not([data-theme="light"]) .theme-toggle .icon-moon { display: none; }
 }
+
+/* Header layout: name on the left, menu and theme toggle on the right.
+   The toggle is always the last item in the top row. */
+.site-header .wrap { justify-content: flex-start; flex-wrap: nowrap; }
+.site-header nav { margin-left: auto; }
+.theme-toggle { flex: 0 0 auto; margin-left: 1.25rem; }
+
+@media (max-width: 760px) {
+  .site-header .wrap { flex-wrap: wrap; }
+  .brand { order: 1; }
+  .theme-toggle { order: 2; margin-left: auto; }
+  .site-header nav { order: 3; flex-basis: 100%; margin-left: 0; }
+}
