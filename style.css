@@ -1,21 +1,26 @@
+/* Palette: warm white, deep ink text, plum accent, sand rules. */
 :root {
-  --text: #1f2328;
-  --muted: #59636e;
-  --accent: #0b5cad;
-  --line: #d8dee4;
-  --bg: #ffffff;
-  --tag-bg: #eef3f8;
-  --max: 46rem;
+  --text: #1c1d2b;
+  --muted: #5f6f73;
+  --accent: #7a2349;
+  --accent-soft: #f6ecef;
+  --line: #ddd3c8;
+  --bg: #fdfcfa;
+  --tag-bg: #f4efe9;
+  --max: 48rem;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #e6edf3;
-    --muted: #9198a1;
-    --accent: #58a6ff;
-    --line: #30363d;
-    --bg: #0d1117;
-    --tag-bg: #161b22;
+    --text: #ece8e3;
+    --muted: #a3afb2;
+    --accent: #e08aad;
+    --accent-soft: #2e1a23;
+    --line: #3d3833;
+    --bg: #17161d;
+    --tag-bg: #221f26;
   }
 }
 
@@ -25,9 +30,9 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--sans);
   font-size: 1.0625rem;
-  line-height: 1.65;
+  line-height: 1.7;
   color: var(--text);
   background: var(--bg);
 }
@@ -39,8 +44,9 @@ body {
 }
 
 a { color: var(--accent); text-decoration: none; }
-a:hover { text-decoration: underline; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
+/* Header and navigation */
 .site-header {
   position: sticky;
   top: 0;
@@ -55,56 +61,122 @@ a:hover { text-decoration: underline; }
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem 1.5rem;
-  padding-top: 0.75rem;
-  padding-bottom: 0.75rem;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
 }
 
-.brand { font-weight: 600; color: var(--text); }
+.brand {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.brand:hover { text-decoration: none; color: var(--accent); }
 
-nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.95rem; }
-nav a { color: var(--muted); }
-nav a:hover { color: var(--accent); }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+nav a { color: var(--text); }
+nav a:hover { color: var(--accent); text-decoration: none; }
+nav a[aria-current="page"] {
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 2px;
+}
 
-.hero { padding: 3.5rem 0 1.5rem; }
-.hero h1 { margin: 0; font-size: 2.25rem; line-height: 1.2; }
-.role { margin: 0.5rem 0 0; color: var(--muted); }
-.links { display: flex; gap: 1rem; margin-top: 1rem; }
+/* Home page header block */
+.hero { padding: 3.5rem 0 2rem; }
+.hero h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 2.4rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.role { margin: 0.6rem 0 0; color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.25rem; }
+.links a {
+  border: 1px solid var(--accent);
+  border-radius: 3px;
+  padding: 0.2rem 0.8rem;
+  font-size: 0.88rem;
+}
+.links a:hover { background: var(--accent-soft); text-decoration: none; }
 
-section { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: 4rem; }
-section.hero { border-top: none; }
+/* Sections */
+section {
+  padding: 2rem 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 4rem;
+}
+section.hero, section.first { border-top: none; }
+section.first { padding-top: 2.75rem; }
 
-h2 { font-size: 1.35rem; margin: 0 0 1rem; }
+h2 {
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 0 0 1.1rem;
+}
 h3 { font-size: 1.05rem; margin: 0; }
 
+h3.group {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin: 1.5rem 0 0.6rem;
+}
+h2 + h3.group { margin-top: 0; }
+
+/* Keyword tags */
 .tags { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .tags li {
   background: var(--tag-bg);
   border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 0.2rem 0.8rem;
+  border-radius: 3px;
+  padding: 0.15rem 0.75rem;
   font-size: 0.92rem;
 }
 
-.entry { margin-bottom: 1.25rem; }
-.entry-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; align-items: baseline; }
-.when { color: var(--muted); font-size: 0.92rem; }
+/* Experience, education and software entries */
+.entry { margin-bottom: 1.5rem; }
+.entry-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  align-items: baseline;
+}
+.when { color: var(--muted); font-size: 0.9rem; }
 .sub { margin: 0.15rem 0 0.5rem; color: var(--muted); }
 .entry ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
 
+/* Project lists */
+ul.projects { padding-left: 1.2rem; margin: 0 0 0.5rem; }
+ul.projects li { margin-bottom: 0.6rem; }
+ul.projects li::marker { color: var(--accent); }
+
+/* Publications and talks */
 .pubs { padding-left: 1.2rem; }
-.pubs li { margin-bottom: 0.75rem; }
-
-.site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; padding: 1.5rem 0 2.5rem; }
-
-h3.group { font-size: 0.95rem; color: var(--muted); font-weight: 600; margin: 1rem 0 0.5rem; }
-h3.group:first-of-type { margin-top: 0; }
+.pubs li { margin-bottom: 0.85rem; }
+.pubs li::marker { color: var(--accent); }
 .note { color: var(--muted); font-size: 0.9rem; margin: 0; }
 ul.plain { list-style: none; padding: 0; margin: 0; }
-ul.plain li { margin-bottom: 0.6rem; }
+ul.plain li { margin-bottom: 0.7rem; }
 ul.plain .when { display: inline-block; min-width: 5.5rem; }
 
-nav a[aria-current="page"] { color: var(--text); font-weight: 600; }
-section.first { border-top: none; padding-top: 2.5rem; }
-ul.projects { padding-left: 1.2rem; margin: 0 0 0.5rem; }
-ul.projects li { margin-bottom: 0.5rem; }
-#projects h3.group { margin-top: 1.25rem; }
+.site-footer {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.85rem;
+  padding: 1.5rem 0 2.5rem;
+  margin-top: 1rem;
+}
