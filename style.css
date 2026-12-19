@@ -230,3 +230,15 @@ ul.plain .when { display: inline-block; min-width: 5.5rem; }
   .theme-toggle { order: 2; margin-left: auto; }
   .site-header nav { order: 3; flex-basis: 100%; margin-left: 0; }
 }
+
+/* Keep the name and the menu on one line on wide screens. */
+.site-header .wrap { max-width: 64rem; }
+.brand { white-space: nowrap; }
+.site-header nav { flex-wrap: nowrap; white-space: nowrap; }
+
+@media (max-width: 900px) {
+  .site-header .wrap { flex-wrap: wrap; }
+  .brand { order: 1; }
+  .theme-toggle { order: 2; margin-left: auto; }
+  .site-header nav { order: 3; flex-basis: 100%; margin-left: 0; flex-wrap: wrap; white-space: normal; }
+}
