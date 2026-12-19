@@ -18,11 +18,11 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/profile.jpg">
   <link rel="preload" href="fonts/source-serif-4-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <script>
     try { var t = localStorage.getItem("theme"); if (t) { document.documentElement.setAttribute("data-theme", t); } } catch (e) {}
   </script>
-  <script src="theme.js?v=6" defer></script>
+  <script src="theme.js?v=7" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -79,8 +79,11 @@
 
       <article class="card">
         <figure class="card-media">
-          <img src="images/packing_defects.jpg" width="633" height="647" loading="lazy"
+          <picture>
+            <source srcset="images/packing_defects.webp" type="image/webp">
+            <img src="images/packing_defects.jpg" width="480" height="491" loading="lazy" decoding="async"
                alt="Top view of a bacterial model membrane with lipid packing defects shown as purple surfaces and a bound peptide.">
+          </picture>
           <figcaption>Packing defects (purple) next to a bound peptide. Adapted from Sankaran, Saiba et al., <em>J. Membr. Biol.</em> 2024, CC BY 4.0.</figcaption>
         </figure>
         <div class="card-body">
@@ -102,8 +105,12 @@
 
       <article class="card card-wide">
         <figure class="card-media">
-          <img src="images/amp_softening.jpg" width="1400" height="300" loading="lazy"
+          <picture>
+            <source type="image/webp" srcset="images/amp_softening-800.webp 800w, images/amp_softening.webp 1400w"
+                    sizes="(max-width: 760px) 100vw, 46rem">
+            <img src="images/amp_softening.jpg" width="1400" height="300" loading="lazy" decoding="async"
                alt="Three coarse-grained membranes, each with bound peptides of a different antimicrobial peptide shown in red, blue and green.">
+          </picture>
           <figcaption>Aedesin (red), arenicin-1 (blue) and indolicidin (green) on a POPE:POPG membrane.</figcaption>
         </figure>
         <div class="card-body">

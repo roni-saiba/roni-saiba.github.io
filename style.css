@@ -268,6 +268,8 @@ ul.plain .when { display: inline-block; min-width: 5.5rem; }
 }
 
 figure { margin: 0; }
+/* picture wraps img for WebP; keep layout as if only the img were there */
+picture { display: contents; }
 figure img {
   display: block;
   width: 100%;
