@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research - Roni Saiba</title>
   <meta name="description" content="Roni Saiba. Membrane biophysics, antimicrobial peptides, lipid nanoparticles, and polymer physics of chromatin and transcription.">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script>
     try { var t = localStorage.getItem("theme"); if (t) { document.documentElement.setAttribute("data-theme", t); } } catch (e) {}
   </script>
@@ -59,33 +59,104 @@
       <h2>Current projects</h2>
 
       <h3 class="group">Membrane mechanics</h3>
-      <ul class="projects">
-        <li><strong>Antimicrobial peptides and bacterial membranes.</strong> How
-          antimicrobial peptides (AMPs) and their synthetic polymer mimics act on
-          bacterial membranes, at two scales. At the microscopic scale, I study the
-          lipid packing defects that AMPs create and use to insert. At the
-          macroscopic scale, I measure how bound AMPs soften the bending rigidity
-          of the bilayer with dose. Current work includes the mechanism of the
-          peptide aedesin.</li>
-        <li><strong>Lipid nanoparticle membrane fusion.</strong> Simulations of how
-          LNPs fuse with target membranes (Okayama University, from 2027).</li>
-        <li><strong>Pore fate beside an adherent condensate.</strong> A lattice model
-          and a parameter-free continuum theory for when a membrane pore next to an
-          adherent condensate or nanoparticle reseals or grows.</li>
-      </ul>
+      <p class="lead">
+        Antimicrobial peptides (AMPs) and their synthetic polymer mimics act at the
+        membrane interface. I study their action at two scales: microscopic lipid
+        packing defects and macroscopic bending rigidity.
+      </p>
+
+      <article class="card">
+        <figure class="card-media">
+          <img src="images/packing_defects.jpg" width="633" height="647" loading="lazy"
+               alt="Top view of a bacterial model membrane with lipid packing defects shown as purple surfaces and a bound peptide.">
+          <figcaption>Packing defects (purple) next to a bound peptide. Adapted from Sankaran, Saiba et al., <em>J. Membr. Biol.</em> 2024, CC BY 4.0.</figcaption>
+        </figure>
+        <div class="card-body">
+          <p class="kicker">Microscopic scale</p>
+          <h4>Lipid packing defects</h4>
+          <p>
+            AMPs find and enlarge transient gaps in the lipid headgroup layer, and
+            use them to insert. I showed that the structural class of a peptide
+            (helix, beta sheet or coil) sets how deep it inserts and which defects
+            it creates. Anionic groups in cationic polymer mimics let them engage
+            deep defects.
+          </p>
+          <p class="key-papers"><span>Key papers</span>
+            <a href="https://doi.org/10.1007/s00232-024-00318-z">J. Membr. Biol. 2024</a>
+            <a href="https://doi.org/10.1021/acs.jpcb.5c00321">J. Phys. Chem. B 2025</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="card card-wide">
+        <figure class="card-media">
+          <img src="images/amp_softening.jpg" width="1400" height="300" loading="lazy"
+               alt="Three coarse-grained membranes, each with bound peptides of a different antimicrobial peptide shown in red, blue and green.">
+          <figcaption>Aedesin (red), arenicin-1 (blue) and indolicidin (green) on a POPE:POPG membrane.</figcaption>
+        </figure>
+        <div class="card-body">
+          <p class="kicker">Macroscopic scale</p>
+          <h4>Bending rigidity and membrane softening</h4>
+          <p>
+            Bound AMPs soften the membrane. The bending modulus falls linearly with
+            the number of bound peptides, while the tilt and twist moduli do not
+            change. Leibler's theory of curvature coupling explains the softening
+            without free parameters. Current work includes the mechanism of the
+            peptide aedesin.
+          </p>
+          <p class="key-papers"><span>Key paper</span>
+            <a href="https://doi.org/10.64898/2026.06.18.733300">bioRxiv 2026</a>
+            <a href="https://github.com/roni-saiba/Membrane-bending-moduli">Code</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="card card-text">
+        <div class="card-body">
+          <p class="kicker">Okayama University, from 2027</p>
+          <h4>Lipid nanoparticle membrane fusion</h4>
+          <p>Simulations of how lipid nanoparticles (LNPs) fuse with target membranes.</p>
+        </div>
+      </article>
+
+      <article class="card card-text">
+        <div class="card-body">
+          <p class="kicker">Theory and lattice simulation</p>
+          <h4>Pore fate beside an adherent condensate</h4>
+          <p>
+            A lattice model and a parameter-free continuum theory for when a membrane
+            pore next to an adherent condensate or nanoparticle reseals or grows.
+          </p>
+        </div>
+      </article>
 
       <h3 class="group">Polymer physics of transcription and chromatin</h3>
-      <ul class="projects">
-        <li><strong>Protein-chromatin cocondensation.</strong> Coarse-grained polymer
-          simulations that ask whether protein affinity or protein turnover sets how
-          a condensate reorganizes the genome.</li>
-        <li><strong>Transcription-coupled condensates.</strong> Polymer models of
-          enhancer-promoter communication through condensates that form at
-          active genes.</li>
-        <li><strong>Chromatin marks near active genes.</strong> Models of how
-          transcription writes marks on chromatin, and whether the marks stay
-          local or spread through 3D contacts.</li>
-      </ul>
+      <p class="lead">
+        Chromatin is a long polymer that folds inside the nucleus. I use
+        coarse-grained polymer models to study how condensates and transcription
+        reorganize it.
+      </p>
+
+      <div class="card-grid">
+        <article class="card card-text">
+          <div class="card-body">
+            <h4>Protein-chromatin cocondensation</h4>
+            <p>Does protein affinity or protein turnover set how a condensate reorganizes the genome?</p>
+          </div>
+        </article>
+        <article class="card card-text">
+          <div class="card-body">
+            <h4>Transcription-coupled condensates</h4>
+            <p>Polymer models of enhancer-promoter communication through condensates at active genes.</p>
+          </div>
+        </article>
+        <article class="card card-text">
+          <div class="card-body">
+            <h4>Chromatin marks near active genes</h4>
+            <p>How transcription writes marks on chromatin, and whether the marks spread through 3D contacts.</p>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
 

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Roni Saiba</title>
   <meta name="description" content="Roni Saiba. Membrane biophysics, antimicrobial peptides, lipid nanoparticles, and polymer physics of chromatin and transcription.">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script>
     try { var t = localStorage.getItem("theme"); if (t) { document.documentElement.setAttribute("data-theme", t); } } catch (e) {}
   </script>
@@ -32,14 +32,24 @@
 
   <main class="wrap">
     <section class="hero">
-      <h1>Roni Saiba</h1>
-      <p class="role">Computational biophysics and soft matter. Postdoctoral researcher with Prof. Wataru Shinoda, Okayama University, from January 2027.</p>
-      <p class="links">
-        <a href="https://orcid.org/0009-0002-4139-2226">ORCID</a>
-        <a href="https://github.com/roni-saiba">GitHub</a>
-        <a href="mailto:saiba.academic@gmail.com">Email</a>
-        <!-- TODO: add Google Scholar or LinkedIn links if wanted -->
-      </p>
+      <div class="hero-grid">
+        <div class="hero-text">
+          <h1>Roni Saiba</h1>
+          <p class="role">Computational biophysics and soft matter</p>
+          <p class="affil">Postdoctoral researcher with Prof. Wataru Shinoda,<br>Okayama University, from January 2027</p>
+          <p class="links">
+            <a href="https://orcid.org/0009-0002-4139-2226">ORCID</a>
+            <a href="https://github.com/roni-saiba">GitHub</a>
+            <a href="mailto:saiba.academic@gmail.com">Email</a>
+            <!-- TODO: add Google Scholar or LinkedIn links if wanted -->
+          </p>
+        </div>
+        <figure class="hero-figure">
+          <img src="images/membrane_peptides.jpg" width="900" height="579"
+               alt="Coarse-grained bacterial model membrane with bound antimicrobial peptides shown in red.">
+          <figcaption>Antimicrobial peptides (red) bound to a coarse-grained bacterial model membrane.</figcaption>
+        </figure>
+      </div>
     </section>
 
     <section id="about">
@@ -59,10 +69,6 @@
         I also work on polymer physics problems in the cell nucleus, such as
         protein-chromatin cocondensation and transcription-coupled condensates.
         I build simple models whose predictions I can test against theory.
-      </p>
-      <p>
-        I write open, config-driven analysis software, so that the numbers in a
-        paper can be reproduced from the raw trajectories.
       </p>
     </section>
   </main>
