@@ -10,5 +10,4 @@ Plain HTML and CSS. No build step.
 - After a change to `style.css` or `theme.js`, increase the `?v=` number in their links
   in every page, so that browsers load the new file.
 - Fonts: Source Serif 4, SIL Open Font License (`fonts/OFL-LICENSE.txt`).
-- To add a CV, put `cv.pdf` in the root and replace the CV comment in each header with
-  `<a class="cv-button" href="cv.pdf">CV</a>`.
+- `cv.pdf` is the public CV (pages without referees). Replace the file to update it.

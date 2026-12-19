@@ -513,3 +513,10 @@ h3.year {
   font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
   border: 1px solid var(--accent); border-radius: 3px; padding: 0.2rem 0.7rem;
 }
+.cv-button:hover { background: var(--accent-soft); text-decoration: none; }
+.site-header .cv-button { flex: 0 0 auto; }
+
+@media (max-width: 900px) {
+  .site-header .cv-button { order: 2; margin-left: auto; }
+  .site-header .cv-button + .theme-toggle { margin-left: 0.75rem; }
+}
