@@ -201,8 +201,8 @@ ul.projects li::marker { color: var(--accent); }
 .pubs li::marker { color: var(--accent); }
 .note { color: var(--muted); font-size: 0.9rem; margin: 0; }
 ul.plain { list-style: none; padding: 0; margin: 0; }
-ul.plain li { margin-bottom: 0.7rem; }
-ul.plain .when { display: inline-block; min-width: 5.5rem; }
+ul.plain li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; margin-bottom: 0.7rem; }
+ul.plain .when { padding-top: 0.1rem; }
 
 .site-footer {
   border-top: 1px solid var(--line);
@@ -249,7 +249,7 @@ ul.plain .when { display: inline-block; min-width: 5.5rem; }
 }
 
 /* Keep the name and the menu on one line on wide screens. */
-.site-header .wrap { max-width: 64rem; }
+.site-header .wrap { max-width: var(--max); }
 .brand { white-space: nowrap; }
 .site-header nav { flex-wrap: nowrap; white-space: nowrap; }
 
@@ -398,7 +398,6 @@ h2::after {
   object-fit: cover;
   border-radius: 6px;
   border: 1px solid var(--line);
-  box-shadow: var(--shadow);
 }
 .about-figure { float: right; width: 45%; margin: 0.3rem 0 1rem 1.5rem; }
 .about-figure img { border: 1px solid var(--line); }
@@ -437,7 +436,7 @@ ul.news time {
 }
 
 /* ---------- Publications ---------- */
-h3.year {
+h2.year {
   font-family: var(--serif);
   font-size: 1.15rem;
   color: var(--muted);
@@ -467,6 +466,7 @@ h3.year {
 }
 .label-preprint { color: #8a5a00; border-color: #e3c58f; background: #fbf3e2; }
 .label-journal { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+.label-review { color: var(--muted); }
 .label-oa { color: #2f6b3a; border-color: #a9cdb0; background: #ecf5ee; }
 :root[data-theme="dark"] .label-preprint { color: #e8c486; background: transparent; border-color: #6b5530; }
 :root[data-theme="dark"] .label-oa { color: #9fd3a9; background: transparent; border-color: #3f6647; }
@@ -474,7 +474,7 @@ h3.year {
   :root:not([data-theme="light"]) .label-preprint { color: #e8c486; background: transparent; border-color: #6b5530; }
   :root:not([data-theme="light"]) .label-oa { color: #9fd3a9; background: transparent; border-color: #3f6647; }
 }
-.pub-title { font-family: var(--serif); font-size: 1.08rem; font-weight: 600; line-height: 1.4; }
+.pub-title { margin: 0; font-family: var(--serif); font-size: 1.08rem; font-weight: 600; line-height: 1.4; }
 .pub-authors { margin-top: 0.3rem !important; font-size: 0.95rem; }
 .pub-venue { font-size: 0.92rem; color: var(--muted); }
 .pub-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem !important; }
@@ -489,7 +489,7 @@ h3.year {
 .pub-links a:hover { background: var(--accent-soft); text-decoration: none; }
 
 /* ---------- Footer ---------- */
-.site-footer .wrap { max-width: 64rem; }
+.site-footer .wrap { max-width: var(--max); }
 .footer-grid {
   display: flex;
   flex-wrap: wrap;
@@ -523,3 +523,82 @@ h3.year {
   .site-header .cv-button { order: 2; margin-left: auto; }
   .site-header .cv-button + .theme-toggle { margin-left: 0.75rem; }
 }
+
+/* ---------- Review fixes (v9) ---------- */
+/* Page title: same look as section headings. */
+h1.page-title {
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 1.1rem;
+}
+h1.page-title::after {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 2px;
+  margin-top: 0.45rem;
+  background: var(--accent);
+}
+h2.year::after { display: none; }
+h1.page-title + h2.year { margin-top: 1rem; }
+
+/* Heading for screen readers and search engines only. */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Underline links in running text, so that they do not depend on colour. */
+main a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+main a:hover { text-decoration-thickness: 2px; }
+.links a, .key-papers a, .pub-links a, .card-body h3 a, .card-body h4 a,
+.links a:hover, .key-papers a:hover, .pub-links a:hover { text-decoration: none; }
+.card-body h3 a:hover, .card-body h4 a:hover { text-decoration: underline; }
+
+/* Visible keyboard focus */
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Card title as h3 (software section) */
+.card-body h3 {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
+
+/* Two-column card grid */
+.card-grid-2 { grid-template-columns: repeat(2, 1fr); margin-bottom: 1.25rem; }
+
+/* Thesis line in normal text colour */
+.sub.thesis { color: var(--text); }
+
+/* Official ORCID colours for the footer icon */
+.orcid-circle { fill: #a6ce39; }
+
+@media (max-width: 760px) {
+  .card-grid-2 { grid-template-columns: 1fr; }
+  /* Wide figure: keep it readable and let it scroll sideways */
+  .card-wide .card-media { overflow-x: auto; }
+  .card-wide .card-media img { min-width: 42rem; }
+}
+
+/* Phone: keep the menu on one row */
+@media (max-width: 480px) {
+  .site-header nav { gap: 0.25rem 0.9rem; letter-spacing: 0.06em; font-size: 0.74rem; }
+}
+.card-grid .card-body p.kicker { font-size: 0.72rem; }

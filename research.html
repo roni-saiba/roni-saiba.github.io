@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research - Roni Saiba</title>
-  <meta name="description" content="Roni Saiba. Computational biophysics and soft matter: antimicrobial peptides, membrane mechanics, lipid nanoparticles, and polymer physics of chromatin and transcription.">
+  <meta name="description" content="Research of Roni Saiba: membrane mechanics of antimicrobial peptides, lipid nanoparticle fusion, membrane pores, and polymer physics of chromatin and transcription.">
   <link rel="canonical" href="https://roni-saiba.github.io/research.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Roni Saiba">
   <meta property="og:title" content="Research - Roni Saiba">
-  <meta property="og:description" content="Roni Saiba. Computational biophysics and soft matter: antimicrobial peptides, membrane mechanics, lipid nanoparticles, and polymer physics of chromatin and transcription.">
+  <meta property="og:description" content="Research of Roni Saiba: membrane mechanics of antimicrobial peptides, lipid nanoparticle fusion, membrane pores, and polymer physics of chromatin and transcription.">
   <meta property="og:url" content="https://roni-saiba.github.io/research.html">
   <meta property="og:image" content="https://roni-saiba.github.io/images/profile.jpg">
   <meta property="og:image:width" content="480">
@@ -18,11 +18,11 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/profile.jpg">
   <link rel="preload" href="fonts/source-serif-4-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
   <script>
     try { var t = localStorage.getItem("theme"); if (t) { document.documentElement.setAttribute("data-theme", t); } } catch (e) {}
   </script>
-  <script src="theme.js?v=8" defer></script>
+  <script src="theme.js?v=9" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -44,6 +44,7 @@
   </header>
 
   <main id="content" class="wrap">
+    <h1 class="visually-hidden">Research</h1>
     <section class="first" id="interests">
       <h2>Research interests</h2>
       <h3 class="group">Membrane mechanics</h3>
@@ -68,7 +69,7 @@
     </section>
 
     <section id="projects">
-      <h2>Current projects</h2>
+      <h2>Projects</h2>
 
       <h3 class="group">Membrane mechanics</h3>
       <p class="lead">
@@ -87,14 +88,14 @@
           <figcaption>Packing defects (purple) next to a bound peptide. Adapted from Sankaran, Saiba et al., <em>J. Membr. Biol.</em> 2024, CC BY 4.0.</figcaption>
         </figure>
         <div class="card-body">
-          <p class="kicker">Microscopic scale</p>
+          <p class="kicker">Coarse-grained MD, microscopic scale</p>
           <h4>Lipid packing defects</h4>
           <p>
             AMPs find and enlarge transient gaps in the lipid headgroup layer, and
             use them to insert. We showed that the structural class of a peptide
             (helix, beta sheet or coil) sets how deep it inserts and which defects
-            it creates. Anionic groups in cationic polymer mimics let them engage
-            deep defects.
+            it creates. In cationic polymer mimics, anionic groups help the
+            polymer insert into deep defects.
           </p>
           <p class="key-papers"><span>Key papers</span>
             <a href="https://doi.org/10.1007/s00232-024-00318-z">J. Membr. Biol. 2024</a>
@@ -114,7 +115,7 @@
           <figcaption>Aedesin (red), arenicin-1 (blue) and indolicidin (green) on a POPE:POPG membrane.</figcaption>
         </figure>
         <div class="card-body">
-          <p class="kicker">Macroscopic scale</p>
+          <p class="kicker">Coarse-grained MD, macroscopic scale</p>
           <h4>Bending rigidity and membrane softening</h4>
           <p>
             Bound AMPs soften the membrane. The bending modulus falls linearly with
@@ -129,43 +130,45 @@
         </div>
       </article>
 
-      <article class="card card-text">
-        <div class="card-body">
-          <p class="kicker">Okayama University, from 2027</p>
-          <h4>Lipid nanoparticle membrane fusion</h4>
-          <p>Simulations of how lipid nanoparticles (LNPs) fuse with target membranes.</p>
-        </div>
-      </article>
-
-      <article class="card card-text">
-        <div class="card-body">
-          <p class="kicker">Theory and lattice simulation</p>
-          <h4>Pore fate beside an adherent condensate</h4>
-          <p>
-            A lattice model and a parameter-free continuum theory for when a membrane
-            pore next to an adherent condensate or nanoparticle reseals or grows.
-          </p>
-        </div>
-      </article>
+      <div class="card-grid card-grid-2">
+        <article class="card card-text">
+          <div class="card-body">
+            <p class="kicker">Molecular simulation</p>
+            <h4>Lipid nanoparticle membrane fusion</h4>
+            <p>From 2027 at Okayama University, I will simulate how lipid nanoparticles (LNPs) fuse with target membranes.</p>
+          </div>
+        </article>
+        <article class="card card-text">
+          <div class="card-body">
+            <p class="kicker">Lattice model and continuum theory</p>
+            <h4>Pore fate beside an adherent condensate</h4>
+            <p>
+              I study whether a membrane pore next to an adherent condensate or
+              nanoparticle reseals or grows, with a lattice model and a
+              parameter-free continuum theory.
+            </p>
+          </div>
+        </article>
+      </div>
 
       <h3 class="group">Polymer physics of transcription and chromatin</h3>
       <p class="lead">
         Chromatin is a long polymer that folds inside the nucleus. I use
-        coarse-grained polymer models to study how biological processes
-        reorganize it.
+        coarse-grained polymer models to study how protein binding and
+        transcription reorganize it.
       </p>
 
       <div class="card-grid">
         <article class="card card-text">
           <div class="card-body">
-            <h4>Protein-chromatin cocondensation</h4>
-            <p>Does protein affinity or protein turnover set how a condensate reorganizes the genome?</p>
+            <h4>Protein-chromatin co-condensation</h4>
+            <p>Whether protein affinity or protein turnover sets how a condensate reorganizes the genome.</p>
           </div>
         </article>
         <article class="card card-text">
           <div class="card-body">
             <h4>Transcription-coupled condensates</h4>
-            <p>Polymer models of enhancer-promoter communication through condensates at active genes.</p>
+            <p>How condensates at active genes bring enhancers and promoters together.</p>
           </div>
         </article>
         <article class="card card-text">
@@ -182,16 +185,16 @@
       <article class="card card-text">
         <div class="card-body">
           <p class="kicker">Python, MIT license</p>
-          <h4><a href="https://github.com/roni-saiba/Membrane-bending-moduli">Membrane analysis toolkit</a></h4>
+          <h3><a href="https://github.com/roni-saiba/Membrane-bending-moduli">Membrane analysis toolkit</a></h3>
           <p>
             Trajectory analysis for lipid bilayers with membrane-active solutes. It
-            computes elastic moduli from lipid director fluctuation spectra, area
-            compressibility, lateral pressure profiles, thickness maps, acyl chain
-            order, insertion depth, lateral RDFs, solute footprints, and packing
-            defect statistics. A single YAML file describes each system.
+            computes elastic moduli from lipid director fluctuation spectra. It also
+            computes area compressibility, lateral pressure profiles, thickness maps,
+            acyl chain order, insertion depth, lateral RDFs, solute footprints and
+            packing defect statistics. A single YAML file describes each system.
           </p>
           <p class="key-papers"><span>Links</span>
-            <a href="https://github.com/roni-saiba/Membrane-bending-moduli">GitHub</a>
+            <a href="https://github.com/roni-saiba/Membrane-bending-moduli">GitHub: Membrane-bending-moduli</a>
             <a href="https://doi.org/10.64898/2026.06.18.733300">bioRxiv 2026</a>
           </p>
         </div>
@@ -207,7 +210,7 @@
       </div>
       <div class="footer-icons">
         <a href="https://scholar.google.com/citations?user=4Wvh_L0AAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3L1 9l11 6 9-4.9V17h2V9L12 3z"/><path fill="currentColor" d="M5 13.2V17c0 1.7 3.1 3 7 3s7-1.3 7-3v-3.8l-7 3.8-7-3.8z"/></svg></a>
-        <a href="https://orcid.org/0009-0002-4139-2226" aria-label="ORCID" title="ORCID"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="currentColor"/><text x="12" y="15.8" text-anchor="middle" font-size="10" font-family="Arial, sans-serif" font-weight="700" style="fill: var(--bg)">iD</text></svg></a>
+        <a href="https://orcid.org/0009-0002-4139-2226" aria-label="ORCID" title="ORCID"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle class="orcid-circle" cx="12" cy="12" r="10.5"/><text x="12" y="15.8" text-anchor="middle" font-size="10" font-family="Arial, sans-serif" font-weight="700" fill="#ffffff">iD</text></svg></a>
         <a href="https://github.com/roni-saiba" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
         <a href="https://www.linkedin.com/in/roni-saiba" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm7 0h3.8v1.6h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5z"/></svg></a>
         <a href="mailto:saiba.academic@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 6.5l9 6.5 9-6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
