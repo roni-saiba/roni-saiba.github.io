@@ -24,7 +24,7 @@
   --line: #ddd3c8;
   --bg: #fdfcfa;
   --tag-bg: #f4efe9;
-  --max: 48rem;
+  --max: 56rem;
   --serif: "Source Serif 4", "Iowan Old Style", Palatino, Georgia, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
@@ -311,7 +311,7 @@ h2::after {
   background: var(--accent);
 }
 
-.lead { color: var(--muted); margin: 0 0 1.25rem; max-width: 40rem; }
+.lead { color: var(--muted); margin: 0 0 1.25rem; max-width: 46rem; }
 
 /* Project cards */
 .card {
@@ -615,16 +615,6 @@ a:focus-visible, button:focus-visible {
   }
   .card-grid > .card,
   .card-grid > .card > .card-body { grid-row: span 2; }
-}
-
-/* Two-card grid: centre each text block vertically in its card, so that the
-   block centres line up when one title wraps. */
-.card-grid-2 > .card,
-.card-grid-2 > .card > .card-body { grid-row: auto; }
-.card-grid-2 > .card { display: block; }
-.card-grid-2 > .card > .card-body {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  height: 100%;
+  .card-grid-2 > .card,
+  .card-grid-2 > .card > .card-body { grid-row: span 3; }
 }
