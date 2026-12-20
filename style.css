@@ -615,6 +615,16 @@ a:focus-visible, button:focus-visible {
   }
   .card-grid > .card,
   .card-grid > .card > .card-body { grid-row: span 2; }
-  .card-grid-2 > .card,
-  .card-grid-2 > .card > .card-body { grid-row: span 3; }
+}
+
+/* Two-card grid: centre each text block vertically in its card, so that the
+   block centres line up when one title wraps. */
+.card-grid-2 > .card,
+.card-grid-2 > .card > .card-body { grid-row: auto; }
+.card-grid-2 > .card { display: block; }
+.card-grid-2 > .card > .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
 }
