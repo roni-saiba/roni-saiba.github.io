@@ -602,3 +602,19 @@ a:focus-visible, button:focus-visible {
   .site-header nav { gap: 0.25rem 0.9rem; letter-spacing: 0.06em; font-size: 0.74rem; }
 }
 .card-grid .card-body p.kicker { font-size: 0.72rem; }
+
+/* Align kicker, title and text rows across cards in one grid row, so that
+   the body text starts at the same height when one title wraps. */
+@supports (grid-template-rows: subgrid) {
+  .card-grid > .card,
+  .card-grid > .card > .card-body {
+    display: grid;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    align-content: start;
+  }
+  .card-grid > .card,
+  .card-grid > .card > .card-body { grid-row: span 2; }
+  .card-grid-2 > .card,
+  .card-grid-2 > .card > .card-body { grid-row: span 3; }
+}
