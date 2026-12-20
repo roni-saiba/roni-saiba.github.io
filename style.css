@@ -618,3 +618,26 @@ a:focus-visible, button:focus-visible {
   .card-grid-2 > .card,
   .card-grid-2 > .card > .card-body { grid-row: span 3; }
 }
+
+/* Home page About: text column and figure column, so that all lines have
+   the same length. On phones, the figure comes after the first paragraph. */
+#about {
+  display: grid;
+  grid-template-columns: 1fr 45%;
+  column-gap: 2rem;
+  align-items: start;
+}
+#about::after { display: none; }
+#about > h2 { grid-column: 1 / -1; }
+#about > p { grid-column: 1; margin-top: 0; }
+#about > .about-figure {
+  grid-column: 2;
+  grid-row: 2 / span 2;
+  float: none;
+  width: auto;
+  margin: 0.3rem 0 0;
+}
+@media (max-width: 760px) {
+  #about { grid-template-columns: 1fr; }
+  #about > .about-figure { grid-column: 1; grid-row: 3; margin: 0 0 1rem; }
+}
